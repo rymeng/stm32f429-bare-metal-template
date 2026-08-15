@@ -1,0 +1,23 @@
+# Editor
+**/.vscode
+
+# Toolchain
+*.axf
+*.bin
+*.d
+*.dep
+*.hex
+*.htm
+*.html
+*.iex
+*.lnp
+*.map
+*.o
+
+# Keil IDE
+*.scvd
+*.uvguix.*
+
+# J-Link
+JLinkLog.txt
+JLinkSettings.ini
