@@ -7,7 +7,7 @@ extern "C" {
 
 #include "stm32f429.h"
 
-extern void board_nop_delay(uint32_t count);
+extern void board_nop_delay(uint32_t loops);
 extern void board_udelay(uint32_t time_us);
 extern void board_mdelay(uint32_t time_ms);
 
