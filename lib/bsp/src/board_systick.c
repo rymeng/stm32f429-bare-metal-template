@@ -1,6 +1,6 @@
 #include "board_systick.h"
 
-void board_cpu_systick_timer_init(uint32_t underflow_rate_hz)
+void board_cpu_systick_init(uint32_t underflow_rate_hz)
 {
     SysTick->CTRL |= SysTick_CTRL_CLKSOURCE_Msk;
     __DSB();

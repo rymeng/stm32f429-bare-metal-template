@@ -7,7 +7,7 @@ extern "C" {
 
 #include "stm32f429.h"
 
-extern void board_cpu_systick_timer_init(uint32_t underflow_rate_hz);
+extern void board_cpu_systick_init(uint32_t underflow_rate_hz);
 
 #ifdef __cplusplus
 }
